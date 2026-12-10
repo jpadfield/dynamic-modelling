@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/281618147.svg)](https://zenodo.org/badge/latestdoi/281618147)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10329045.svg)](https://doi.org/10.5281/zenodo.10329045)
 
 > **Note:** This is the primary development repository. A dissemination copy is maintained under the [National Gallery GitHub organisation](https://github.com/national-gallery/dynamic-modelling).
 > 
